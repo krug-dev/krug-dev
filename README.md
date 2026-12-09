@@ -6,9 +6,8 @@
 
 <br/>
 
-[![Kwork](https://img.shields.io/badge/Kwork-krug__dev-00C853?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2ZmZiI+PGNpcmNsZSBjeD0iOCIgY3k9IjgiIHI9IjgiLz48L3N2Zz4=)](https://kwork.ru/user/krug_dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Repositories-6366f1?style=for-the-badge&logo=github)](https://github.com/krug-dev?tab=repositories)
-[![Email](https://img.shields.io/badge/GitHub-krug--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krug-dev)
+[![Kwork](https://img.shields.io/badge/Заказы_на_Kwork-krug__dev-00C853?style=for-the-badge)](https://kwork.ru/user/krug_dev)
+[![KrugAuth](https://img.shields.io/badge/Флагман-KrugAuth-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/krug-dev/krugauth-android)
 
 </div>
 

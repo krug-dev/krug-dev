@@ -6,8 +6,8 @@
 
 <br/>
 
-[![Kwork](https://img.shields.io/badge/Заказы_на_Kwork-krug__dev-00C853?style=for-the-badge)](https://kwork.ru/user/krug_dev)
 [![KrugAuth](https://img.shields.io/badge/Флагман-KrugAuth-38BDF8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/krug-dev/krugauth-android)
+[![KrugTeam SaaS](https://img.shields.io/badge/SaaS-KrugTeam-6366f1?style=for-the-badge&logo=github)](https://github.com/krug-dev/krugteam-saas)
 
 </div>
 
@@ -20,7 +20,7 @@
 > **Коротко:** от лендинга и бота до своего **SaaS** или **финтех-продукта** на вебе, в телефоне и на компьютере.
 
 - 🎯 Фокус: **понятный UI**, стабильная логика, сдача в срок  
-- 📍 Заказы: **[Kwork — krug_dev](https://kwork.ru/user/krug_dev)** · портфолио на GitHub ниже  
+- 📍 Портфолио — репозитории ниже и на вкладке [**Repositories**](https://github.com/krug-dev?tab=repositories)  
 
 <br/>
 
@@ -115,7 +115,7 @@ dotnet publish Stratum.Droid/Stratum.Droid.csproj -c Release
 
 <br/>
 
-### 🚀 Услуги на Kwork
+### 🚀 Направления работы
 
 | Направление | Описание |
 |-------------|----------|
@@ -144,8 +144,8 @@ dotnet publish Stratum.Droid/Stratum.Droid.csproj -c Release
 
 <div align="center">
 
-[![Kwork заказ](https://img.shields.io/badge/Заказать_на_Kwork-krug__dev-1DB954?style=for-the-badge)](https://kwork.ru/user/krug_dev)
-[![Портфолио GitHub](https://img.shields.io/badge/Портфолио-GitHub-6366f1?style=for-the-badge&logo=github)](https://github.com/krug-dev?tab=repositories)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-krug--dev-6366f1?style=for-the-badge&logo=github)](https://github.com/krug-dev)
+[![Репозитории](https://img.shields.io/badge/Портфолио-Repositories-38BDF8?style=for-the-badge&logo=github)](https://github.com/krug-dev?tab=repositories)
 
 </div>
 

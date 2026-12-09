@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=220&section=header&text=Nikita%20Kruglov&fontSize=46&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-stack+%26+Android+Developer;Kotlin+%7C+Java+%7C+Python+%7C+React;Сайты+под+ключ+%7C+Android+приложения;Clean+code+%7C+UI+that+ships)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Продукты+под+ключ+·+SaaS+·+Финтех;Web+%7C+Mobile+%7C+Desktop+%7C+Telegram;От+лендинга+до+своего+сервиса+на+продакшене;Full-stack+%26+Android+Developer)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,11 +15,39 @@
 
 ### 👋 Обо мне
 
-Привет! Я **Никита Круглов** — разработчик **full-stack** и **Android**. Делаю продакшен-решения: от лендингов и корпоративных сайтов до нативных приложений под **Google Play**.
+Привет! Я **Никита Круглов** — собираю **продукты целиком**: сайт или приложение, сервер, база, интеграции и запуск в прод.
+
+> **Коротко:** от лендинга и бота до своего **SaaS** или **финтех-продукта** на вебе, в телефоне и на компьютере.
 
 - 🎯 Фокус: **понятный UI**, стабильная логика, сдача в срок  
-- 🛠 Стек: **Kotlin · Java · Python · React · Django**  
-- 📍 Фриланс: **[Kwork — krug_dev](https://kwork.ru/user/krug_dev)**
+- 📍 Заказы: **[Kwork — krug_dev](https://kwork.ru/user/krug_dev)** · портфолио на GitHub ниже  
+
+<br/>
+
+### 🧩 Что делаю
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Веб и сервисы**  
+Полноценные сайты и сервисы: фронт, бэк, админка. Связка любых систем — **платежи, CRM, API, webhooks**.
+
+**Боты и автоматизация**  
+**Telegram-боты** под задачу и их подключение к сайту, CRM и оплате.
+
+</td>
+<td width="50%" valign="top">
+
+**Десктоп и мобайл**  
+Программы под **Windows** и **macOS**. **Android** и **iOS**, в том числе **кроссплатформа** из одной кодовой базы.
+
+**Нагрузка, SaaS, финтех**  
+Сервисы под высокую нагрузку; **SaaS** с аккаунтами, ролями, подписками и биллингом. **Финтех:** платежи, кошельки, учёт, личные кабинеты, отчётность.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -66,7 +94,11 @@ dotnet publish Stratum.Droid/Stratum.Droid.csproj -c Release
 ### 🧰 Технологии
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=kotlin,java,py,react,ts,html,css,git,github,docker,postgres&perline=6" />
+<strong>JavaScript · TypeScript · Python · Go · Swift · Kotlin · Java</strong>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=js,ts,py,go,swift,kotlin,java,react,nodejs,html,css,git,github,docker,postgres,mongodb&perline=8" />
 </p>
 
 <br/>
@@ -87,9 +119,24 @@ dotnet publish Stratum.Droid/Stratum.Droid.csproj -c Release
 
 | Направление | Описание |
 |-------------|----------|
-| 📱 **Android** | Приложения на **Kotlin / Java**, публикация в Google Play |
-| 🌐 **Сайты** | Лендинги, визитки, интернет-магазины, **React** + backend |
-| ⚙️ **Backend** | API, парсеры, интеграции на **Python** |
+| 🧩 **Продукт под ключ** | Сайт или приложение + API + БД + деплой и интеграции |
+| 🌐 **Веб и админка** | Лендинги, сервисы, личные кабинеты, **React / Next** + backend |
+| 📱 **Мобайл** | **Android / iOS**, Kotlin, Swift, кроссплатформа из одной базы |
+| 💻 **Desktop** | Программы под **Windows** и **macOS** |
+| 🤖 **Telegram** | Боты и связка с сайтом, CRM, оплатой |
+| ⚙️ **Интеграции** | Платежи, CRM, **webhooks**, сторонние API |
+| ☁️ **SaaS и нагрузка** | Аккаунты, роли, подписки, биллинг, масштабирование |
+| 💳 **Финтех** | Платежи, кошельки, учёт, отчётность |
+
+<br/>
+
+### 📂 Проекты в портфолио
+
+| Проект | Суть |
+|--------|------|
+| [**KrugAuth**](https://github.com/krug-dev/krugauth-android) | Android 2FA (TOTP), Material Design |
+| [**KrugShop 3D**](https://github.com/krug-dev/krugshop-3d) | Магазин материалов с 3D-превью (Compose) |
+| [**KrugTeam**](https://github.com/krug-dev/krugteam-saas) | Team SaaS: чаты, обсуждения, Stripe |
 
 <br/>
 

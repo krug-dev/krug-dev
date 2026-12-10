@@ -132,11 +132,33 @@ dotnet publish Stratum.Droid/Stratum.Droid.csproj -c Release
 
 ### 📂 Проекты в портфолио
 
+**Сайты и веб-сервисы**
+
 | Проект | Суть |
 |--------|------|
-| [**KrugAuth**](https://github.com/krug-dev/krugauth-android) | Android 2FA (TOTP), Material Design |
-| [**KrugShop 3D**](https://github.com/krug-dev/krugshop-3d) | Магазин материалов с 3D-превью (Compose) |
-| [**KrugTeam**](https://github.com/krug-dev/krugteam-saas) | Team SaaS: чаты, обсуждения, Stripe |
+| [PixelStudio](https://github.com/krug-dev/krug-pixelstudio) | Сайт digital-агентства, React + TS |
+| [Admin Console](https://github.com/krug-dev/krug-admin-console) | Админка + FastAPI |
+| [GreenMarket](https://github.com/krug-dev/krug-greenmarket) | Интернет-магазин |
+| [SaaS Landing](https://github.com/krug-dev/krug-saas-landing) | Тёмный лендинг продукта |
+| [Corporate Web](https://github.com/krug-dev/krug-corporate-web) | Корпоративный сайт |
+
+**Android**
+
+| Проект | Суть |
+|--------|------|
+| [Лента и задачи](https://github.com/krug-dev/krug-news-tasks) | Новости + задачи |
+| [Кондитерская](https://github.com/krug-dev/krug-bakery-android) | Каталог и корзина |
+| [Дела в кайф](https://github.com/krug-dev/krug-todo-joy) | TODO, приоритеты, стрики |
+| [Лента и каталог](https://github.com/krug-dev/krug-news-catalog) | Лента + витрина |
+| [Каталог с профилем](https://github.com/krug-dev/krug-shop-auth) | Вход и ЛК |
+
+**Крупные кейсы**
+
+| Проект | Суть |
+|--------|------|
+| [**KrugAuth**](https://github.com/krug-dev/krugauth-android) | Android 2FA (TOTP) |
+| [**KrugShop 3D**](https://github.com/krug-dev/krugshop-3d) | 3D-магазин (Compose) |
+| [**KrugTeam**](https://github.com/krug-dev/krugteam-saas) | Team SaaS, Stripe |
 
 <br/>
 
